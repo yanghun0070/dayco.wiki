@@ -41,7 +41,7 @@ Offset 란?? 파티션 안에 데이터 위치를 유니크한 숫자로 표시�
 https://www.popit.kr/kafka-consumer-group/
 
 
-## Dayco MicroService Message Queue 사용 이유?
+## Dayco MicroService Message Queue 사용하면 좋은 이유?
 
 
 ## Producer / Consumer 실제 환경에서 구축할 때의 설정 값
