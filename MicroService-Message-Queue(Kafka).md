@@ -46,6 +46,8 @@ https://www.popit.kr/kafka-consumer-group/
 
 ## Producer / Consumer 실제 환경에서 구축할 때의 설정 값
 ### Topic 
+- Key 
+- Value 
 
 ### Partition 
 
