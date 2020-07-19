@@ -43,3 +43,38 @@ compile group: 'org.springframework.boot', name: 'spring-boot-starter-oauth2-cli
 ```
 
 #### Client Side
+/src/constants/index.js
+```
+export const API_SOCIAL_URL = 'http://localhost:9999';
+export const API_BASE_URL = 'http://localhost:8000/api';
+export const OAUTH2_REDIRECT_URI = 'http://localhost:3000/oauth2/redirect'
+
+export const GOOGLE_AUTH_URL = API_SOCIAL_URL + '/oauth2/authorization/google?redirect_uri=' + OAUTH2_REDIRECT_URI;
+export const GITHUB_AUTH_URL = API_SOCIAL_URL + '/oauth2/authorization/github?redirect_uri=' + OAUTH2_REDIRECT_URI;
+export const NAVER_AUTH_URL = API_SOCIAL_URL + '/oauth2/authorization/naver?redirect_uri=' + OAUTH2_REDIRECT_URI;
+
+```
+/src/components/user/Login.js
+```
+<Form.Group as={Row}>
+ <Col sm="2"></Col>
+ <Col sm="8">
+  <Button size="sm" block variant="outline-info" href={GOOGLE_AUTH_URL}>
+  <Image src={googleLogo} alt="Google" thumbnail width={26} height={26}/>&nbsp;Log in with Google</Button>
+ </Col>
+ </Form.Group>
+ <Form.Group as={Row}>
+ <Col sm="2"></Col>
+ <Col sm="8">
+  <Button size="sm" block variant="outline-info" href={GITHUB_AUTH_URL}>
+  <Image src={githubLogo} alt="Github" thumbnail width={26} height={26}/>&nbsp;Log in with Github</Button>
+ </Col>
+ </Form.Group>
+ <Form.Group as={Row}>
+ <Col sm="2"></Col>
+ <Col sm="8">
+  <Button size="sm" block variant="outline-info" href={NAVER_AUTH_URL}>
+  <Image src={naverLogo} alt="Naver" thumbnail width={26} height={26}/>&nbsp;Log in with Naver</Button>
+ </Col>
+</Form.Group>
+```
