@@ -1,5 +1,5 @@
 
-**STOMP is the Simple (or Streaming) Text Orientated Messaging Protocol. **
+STOMP is the Simple (or Streaming) Text Orientated Messaging Protocol. 
 
 
 https://stomp.github.io/
