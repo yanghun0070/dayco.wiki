@@ -6,7 +6,7 @@ https://poiemaweb.com/nodejs-socketio
 
 # Spring Websocket CORS 
 https://docs.spring.io/spring/docs/4.2.4.RELEASE/spring-framework-reference/html/websocket.html#websocket-server-allowed-origins
-![websocket](https://www.google.com/imgres?imgurl=https%3A%2F%2Fwww.netiq.com%2Fdocumentation%2Faccess-manager-45%2Fadmin%2Fgraphics%2Fclient_ag_websoc_comm.png&imgrefurl=https%3A%2F%2Fwww.netiq.com%2Fdocumentation%2Faccess-manager-45%2Fadmin%2Fdata%2Ft43b0oprcqxd.html&tbnid=gBKZYEe6G2pEoM&vet=12ahUKEwi059-X4ujrAhWhG6YKHZzNALEQMygBegUIARCRAQ..i&docid=hZoRlo24uxmjrM&w=555&h=491&q=websocket%20schema%20101%20response&hl=ko&ved=2ahUKEwi059-X4ujrAhWhG6YKHZzNALEQMygBegUIARCRAQ)
+![websocket](https://www.netiq.com/documentation/access-manager-45/admin/graphics/client_ag_websoc_comm.png)
 
 
 # 참고자료
