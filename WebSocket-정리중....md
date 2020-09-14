@@ -39,6 +39,7 @@ Connection: Upgrade
 Sec-WebSocket-Accept: s3pPLMBiTxaQ9kYGzzhZRbK+xOo=
 ```
 - https://developer.mozilla.org/ko/docs/WebSockets/Writing_WebSocket_servers
+- https://tools.ietf.org/html/rfc6455
 
 # 참고자료
 - https://supawer0728.github.io/2018/03/30/spring-websocket/
