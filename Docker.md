@@ -16,10 +16,6 @@ dokcer run 명령어로 컨테이너를 생성할 때, `-i` 옵션으로 상호 
 `--name` 옵션에는 컨테이너의 이름을 설정한다.
 `docker create -i -t --name mycentos centos:7`
 
-###
-`docker network inspect bridge` 명령어를 이용하면 네트워크의 자세한 정보를 볼 수 있다.
-
-
 - `docker start` : 컨테이너 시작 명령어 
 - `docker attach` : 컨테이너를 시작하고 내부로 들어가는 명령어
 - `docker run` : `docker pull(이미지가 없을 때)` -> `docker create` -> `docker start` -> `docker attach(-i, -t 옵션을 사용했을 때) 
@@ -130,3 +126,48 @@ https://watch-n-learn.tistory.com/26
 `brctl show docker0` brctl 명령어를 이용해 docker0 브리지에 veth 이 실제로 바인딩됐는 지 알 수 있다.
 `docker network ls` 명령어로 네트워크 목록을 확인할 수 있다. 
 `docker network inspect bridge` 명령어를 이용하면 네트워크의 자세한 정보를 볼 수 있다.
+
+
+### 브리지 네트워크
+### 호스트 네트워크
+### 논 네트워크
+### 컨테이너 네트워크
+### 브리지 네트워크와 --net-alias
+
+
+
+## 컨테이너 자원 할당 제한
+`docker inspect rsyslog` 
+```
+run 명령어에서 설정된 컨테이너의 자원 제한을 변경하려면 update 명령어를 사용한다.
+docker update --cpuset-cpus=1 centos ubuntu
+```
+
+### 컨테이너 메모리 제한
+```
+docker run -d \
+--memory="1g" \
+--name memory_1g \
+nginx
+```
+```
+docker inspect memory_1g | grep "Memory"
+"Memory" : 107341824
+```
+```
+docker run -d  --name memory_4m \
+--memory="4m" \
+mysql:5.7
+```
+```
+docker run -it --name swap_500m \
+--memory=200m \
+--memory-swap=500m \
+ubuntu:14.04
+```
+
+### 컨테이너 CPU 제한
+
+`--cpu-shares` 
+`stress --cpu 1`
+
