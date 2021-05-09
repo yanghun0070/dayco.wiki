@@ -17,14 +17,14 @@ dokcer run 명령어로 컨테이너를 생성할 때, `-i` 옵션으로 상호 
 `--name` 옵션에는 컨테이너의 이름을 설정한다.
 `docker create -i -t --name mycentos centos:7`
 
-`docker start` : 컨테이너 시작 명령어 
-`docker attach` : 컨테이너를 시작하고 내부로 들어가는 명령어
-`docker run` : `docker pull(이미지가 없을 때)` -> `docker create` -> `docker start` -> `docker attach(-i, -t 옵션을 사용했을 때)
-`docker create` : `docker pull(이미지가 없을 때)` -> `docker create`
+- `docker start` : 컨테이너 시작 명령어 
+- `docker attach` : 컨테이너를 시작하고 내부로 들어가는 명령어
+- `docker run` : `docker pull(이미지가 없을 때)` -> `docker create` -> `docker start` -> `docker attach(-i, -t 옵션을 사용했을 때)
+- `docker create` : `docker pull(이미지가 없을 때)` -> `docker create`
 
 컨테이너 이름 대신 ID 를 쓸 수 있다.
 
-`docker ps` : 컨테이너 목록 확인
+- `docker ps` : 컨테이너 목록 확인
 모든 컨테이너를 출력하려면 `-a` 옵션을 추가한다. 
 컨테이너의 상태는 STATUS 항목에서 확인할 수 있다. (Exited : `...` 는 정지된 상태, Up : `..` 실행중인 상태)
 
@@ -39,8 +39,8 @@ dokcer run 명령어로 컨테이너를 생성할 때, `-i` 옵션으로 상호 
 `PORTS` : 컨테이너가 개방한 포트와 호스트에 연결한 포트를 나열한다.
 
 `docker rename 변경되기 전 변경된 후` : 컨테이너 이름을 변경할 수 있다.
-`docker rm 컨테이너 명` : 컨테이너를 삭제
-`docker container prune` : prune 명령어를 입력해서 모든 컨테이너를 삭제할 수 있다.
+- `docker rm 컨테이너 명` : 컨테이너를 삭제
+- `docker container prune` : prune 명령어를 입력해서 모든 컨테이너를 삭제할 수 있다.
 아래와 같이 삭제 가능
 `docker ps -a -q`
  `-a` 는 컨테이너 상태와 관계없이 모든 컨테이너를, `-q` 는 컨테이너의 ID 만 출력하는 역할을 한다.
