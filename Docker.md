@@ -17,9 +17,12 @@ dokcer run 명령어로 컨테이너를 생성할 때, `-i` 옵션으로 상호 
 `--name` 옵션에는 컨테이너의 이름을 설정한다.
 `docker create -i -t --name mycentos centos:7`
 
-`docker start` : 컨테이너 시작 명령어
+`docker start` : 컨테이너 시작 명령어 
+
 `docker attach` : 컨테이너를 시작하고 내부로 들어가는 명령어
+
 `docker run` : `docker pull(이미지가 없을 때)` -> `docker create` -> `docker start` -> `docker attach(-i, -t 옵션을 사용했을 때)
+
 `docker create` : `docker pull(이미지가 없을 때)` -> `docker create`
 
 컨테이너 이름 대신 ID 를 쓸 수 있다.
