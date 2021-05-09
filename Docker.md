@@ -31,7 +31,7 @@ dokcer run 명령어로 컨테이너를 생성할 때, `-i` 옵션으로 상호 
 `docker inspect mycentos | grep Id` 
 컨테이너에게 자동으로 할당되는 고유한 ID 이다. `docker inspect` 명령어를 사용하면 전체 ID를 확인할 수 있다.
 
-`CONTAINER ID` : 컨테이너에서 자동으로 할당되는 고유한 ID 
+`CONTAINER ID` : 컨테이너에서 자동으로 할당되는 고유한 ID
 `IMAGE`  : 컨테이너를 생성할 때 사용된 이미지의 이름
 `COMMAND` : 컨테이너가 시작될 때 실행될 명령어이다. 커맨드는 대부분의 이미지에 미리 내장되어 있기 때문에 별도의 설정할 필요 없다. `/bin/bash` 라는 커멘드가 내장되어 있다.
 `docker run -i -t ubuntu:14.04 echo hello world!` 컨테이너는 실행될 때마다 "echo hello world!" 를 실행한다.
