@@ -71,4 +71,38 @@ B 컨테이너의 IP가 `172.17.0.3` 이라면 A 컨테이너는 이 IP를 써�
 그러나 도커 엔진은 컨테이너에게 내부 IP를 172.17.0.2, 3, 4 ... 와 같이 순차적으로 할당할 수 있다. 이는 컨테이너가 시작할 때마다 재할당하는 것으므로 매번 변경되는 컨테이너의 IP 로 접근하기는 어렵다.
 
 ## Docker 볼륨
+host 볼륨 공유
+```
+docker run -d 
+--name wordpressdb_hostvolume \
+-e MYSQL_ROOT_PASSWORD=password \
+-e MYSQL_DATABASE=wordpress \
+-v /home/wordpress_db: /var/lib/mysql \
+mysql:5.7
+```
 
+```
+docker run -d 
+--name wordpressdb_hostvolume \
+--link wordpressdb_hostvolume:mysql \
+-p 80 \
+wordpress
+```
+워드프레스 컨테이너에 `-p` 옵션으로 컨테이너의 80 포트를 외부에 노출했으므로, docker ps 명령어에서 확인한 wordpressdb_hostvolume 컨테이너의 호스트 포트로 워드프레스 컨테이너에 접속할 수 있다.
+
+`--volumes-from` 옵션을 설정하면 -v 또는 --volume 옵션을 적용한 컨테이너의 볼륨 디렉터리를 공유할 수 있다.
+
+`docker volume create` : `docker volume create --name myvolume` 볼륨을 생성
+`docker volume ls` : 생성된 볼륨을 확인
+
+```
+docker run -i -t --name myvolume_1 \
+-v myvolume:/root/ \
+ubuntu:14.04
+```
+
+`[볼륨의 이름]:[컨테이너의 공유 디렉터리]`
+
+## 도커 네트워크 구조
+
+?
