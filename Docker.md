@@ -19,7 +19,7 @@ dokcer run 명령어로 컨테이너를 생성할 때, `-i` 옵션으로 상호 
 
 - `docker start` : 컨테이너 시작 명령어 
 - `docker attach` : 컨테이너를 시작하고 내부로 들어가는 명령어
-- `docker run` : `docker pull(이미지가 없을 때)` -> `docker create` -> `docker start` -> `docker attach(-i, -t 옵션을 사용했을 때)
+- `docker run` : `docker pull(이미지가 없을 때)` -> `docker create` -> `docker start` -> `docker attach(-i, -t 옵션을 사용했을 때) 
 - `docker create` : `docker pull(이미지가 없을 때)` -> `docker create`
 
 컨테이너 이름 대신 ID 를 쓸 수 있다.
@@ -46,4 +46,15 @@ dokcer run 명령어로 컨테이너를 생성할 때, `-i` 옵션으로 상호 
  `-a` 는 컨테이너 상태와 관계없이 모든 컨테이너를, `-q` 는 컨테이너의 ID 만 출력하는 역할을 한다.
 `docker stop $(docker ps -a -q)`
 `docker rm $(docker ps -a -q)`
+
+
+`docker run -i -t -p 3306:3306 -p 192.168.0.100:7777:80 ubuntu:14.04`
+`-p` 옵션을 사용하면 바인딩할 IP와 PORT 를 명시할 수 있다.
+컨테이너 생성해 내부로 들어오면 다음과 같은 명령어를 차례로 입력해 아파치 웹 서버를 설치할 수 있다.
+```
+apt-get update
+apt-get install apache2 -y
+service apache2 start
+```
+아파치 웹서버의 설치 및  실행이 완료되면 [도커 엔진 호스트의 IP]:80 으로 접근한다.
 
