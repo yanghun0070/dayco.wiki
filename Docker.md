@@ -16,6 +16,7 @@ dokcer run 명령어로 컨테이너를 생성할 때, `-i` 옵션으로 상호 
 `--name` 옵션에는 컨테이너의 이름을 설정한다.
 `docker create -i -t --name mycentos centos:7`
 
+###
 `docker network inspect bridge` 명령어를 이용하면 네트워크의 자세한 정보를 볼 수 있다.
 
 
