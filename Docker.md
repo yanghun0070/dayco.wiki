@@ -16,6 +16,9 @@ dokcer run 명령어로 컨테이너를 생성할 때, `-i` 옵션으로 상호 
 `--name` 옵션에는 컨테이너의 이름을 설정한다.
 `docker create -i -t --name mycentos centos:7`
 
+`docker network inspect bridge` 명령어를 이용하면 네트워크의 자세한 정보를 볼 수 있다.
+
+
 - `docker start` : 컨테이너 시작 명령어 
 - `docker attach` : 컨테이너를 시작하고 내부로 들어가는 명령어
 - `docker run` : `docker pull(이미지가 없을 때)` -> `docker create` -> `docker start` -> `docker attach(-i, -t 옵션을 사용했을 때) 
@@ -122,3 +125,7 @@ veth 인터페이스 뿐 아니라 docker0 이라는 브리지도 존재하는�
 
 - 참고자료
 https://watch-n-learn.tistory.com/26
+
+`brctl show docker0` brctl 명령어를 이용해 docker0 브리지에 veth 이 실제로 바인딩됐는 지 알 수 있다.
+`docker network ls` 명령어로 네트워크 목록을 확인할 수 있다. 
+`docker network inspect bridge` 명령어를 이용하면 네트워크의 자세한 정보를 볼 수 있다.
