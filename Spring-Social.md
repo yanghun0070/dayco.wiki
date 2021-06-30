@@ -34,6 +34,9 @@ https://github.com/settings/developers
 ->  http://localhost:9999/oauth2/callback/github
 - 등록 후에 Client ID, Client Secret 생성됬는 지 확인
 
+##### Social
+https://developers.kakao.com/console/app/604169/product/login
+
 #### Spring Gradle 라이브러리 추가
 
 ```
